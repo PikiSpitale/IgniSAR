@@ -1,0 +1,22 @@
+[
+    {
+        "zona": 0,
+        "probabilidad_incendio": 0.09072808921337128,
+        "prediccion": 0
+    },
+    {
+        "zona": 1,
+        "probabilidad_incendio": 0.10670577734708786,
+        "prediccion": 0
+    },
+    {
+        "zona": 2,
+        "probabilidad_incendio": 0.003337536472827196,
+        "prediccion": 0
+    },
+    {
+        "zona": 3,
+        "probabilidad_incendio": 0.01068908255547285,
+        "prediccion": 0
+    }
+]
